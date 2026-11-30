@@ -1,0 +1,17 @@
+Hi {{ name_token }},
+
+52-WEEK HIGH / LOW - NSE | {{ date }}
+
+{{ n_high }} stocks hit a fresh 52-week HIGH and {{ n_low }} hit a fresh 52-week LOW.
+
+TOP {{ top_n }} - 52-WEEK HIGH
+{% for r in highs %}{{ '%2d'|format(loop.index) }}. {{ '%-12s'|format(r.symbol) }} Rs {{ '%10s'|format(r.ltp|inr) }}  {{ '%8s'|format(r.pchg|pct) }}  (52W high: {{ r.level|inr }})
+{% endfor %}
+TOP {{ top_n }} - 52-WEEK LOW
+{% for r in lows %}{{ '%2d'|format(loop.index) }}. {{ '%-12s'|format(r.symbol) }} Rs {{ '%10s'|format(r.ltp|inr) }}  {{ '%8s'|format(r.pchg|pct) }}  (52W low: {{ r.level|inr }})
+{% endfor %}
+Ranked by % change among stocks touching a new 52-week level. Data as of {{ asof }}. Source: NSE India.
+For information only. Not investment advice. Please consult your advisor before investing.
+
+Regards,
+{{ brand }}

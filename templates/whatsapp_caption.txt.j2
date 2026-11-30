@@ -1,0 +1,8 @@
+*52-Week High/Low | {{ date }}*
+{{ n_high }} stocks at 52W High, {{ n_low }} at 52W Low.
+
+*Top 5 highs:* {% for r in highs[:5] %}{{ r.symbol }} ({{ r.pchg|pct }}){{ ", " if not loop.last }}{% endfor %}
+
+*Top 5 lows:* {% for r in lows[:5] %}{{ r.symbol }} ({{ r.pchg|pct }}){{ ", " if not loop.last }}{% endfor %}
+
+Full lists in the images. Source: NSE. Not investment advice.
