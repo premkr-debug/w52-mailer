@@ -1,34 +1,39 @@
-Hi ,
+Hi ${firstName},
 
 52-WEEK HIGH / LOW - NSE | 30 Nov 2026
 
-71 stocks hit a fresh 52-week HIGH and 35 hit a fresh 52-week LOW.
+73 stocks hit a fresh 52-week HIGH and 42 hit a fresh 52-week LOW.
 
 TOP 10 - 52-WEEK HIGH
- 1. HALEOSLABS   Rs   1,950.00   +17.68%  (52W high: 1,982.00)
- 2. SHUKRAMED    Rs     103.52   +15.04%  (52W high: 104.66)
+ 1. HALEOSLABS   Rs   1,942.20   +17.21%  (52W high: 1,982.00)
+ 2. SHUKRAMED    Rs     103.50   +15.01%  (52W high: 104.66)
  3. IGIL         Rs     472.60   +10.00%  (52W high: 472.60)
- 4. BOSCHLTD     Rs  53,430.00    +8.66%  (52W high: 53,600.00)
- 5. EIMCOELECO   Rs   2,874.80    +8.59%  (52W high: 2,874.80)
- 6. PDSL         Rs     451.35    +7.48%  (52W high: 457.20)
- 7. ICIL         Rs     633.60    +7.10%  (52W high: 667.00)
- 8. CUPID        Rs     416.00    +6.80%  (52W high: 419.00)
- 9. DYNAMATECH   Rs  14,720.00    +6.07%  (52W high: 14,860.00)
-10. SPORTKING    Rs     263.80    +5.93%  (52W high: 272.59)
+ 4. PDSL         Rs     457.65    +8.98%  (52W high: 461.00)
+ 5. BOSCHLTD     Rs  53,275.00    +8.35%  (52W high: 53,600.00)
+ 6. EIMCOELECO   Rs   2,866.70    +8.28%  (52W high: 2,898.50)
+ 7. ICIL         Rs     635.55    +7.43%  (52W high: 667.00)
+ 8. CUPID        Rs     417.30    +7.14%  (52W high: 419.00)
+ 9. DYNAMATECH   Rs  14,802.00    +6.67%  (52W high: 14,860.00)
+10. SPORTKING    Rs     265.54    +6.63%  (52W high: 272.59)
 
 TOP 10 - 52-WEEK LOW
- 1. ENNATURE     Rs     152.70    -6.55%  (52W low: 152.55)
- 2. INTENTECH    Rs      65.00    -6.33%  (52W low: 64.65)
- 3. ELITECON     Rs       3.91    -4.17%  (52W low: 3.90)
- 4. CRYSTALCP    Rs     252.55    -4.12%  (52W low: 250.00)
- 5. GRINFRA      Rs     717.75    -3.81%  (52W low: 715.00)
- 6. LUMINO       Rs      84.29    -3.10%  (52W low: 84.10)
- 7. TCI          Rs     727.15    -3.05%  (52W low: 702.05)
- 8. GRMOVER      Rs      74.48    -2.92%  (52W low: 73.75)
- 9. HGM          Rs      36.50    -2.17%  (52W low: 36.11)
-10. EPACK        Rs     142.50    -1.95%  (52W low: 142.10)
+ 1. SECURKLOUD   Rs      11.03    -9.59%  (52W low: 11.00)
+ 2. INTENTECH    Rs      63.70    -8.20%  (52W low: 63.50)
+ 3. SHERVANI     Rs     291.60    -6.10%  (52W low: 291.60)
+ 4. ENNATURE     Rs     155.00    -5.14%  (52W low: 151.00)
+ 5. ELITECON     Rs       3.90    -4.41%  (52W low: 3.88)
+ 6. CRYSTALCP    Rs     253.45    -3.78%  (52W low: 250.00)
+ 7. TCI          Rs     724.50    -3.41%  (52W low: 702.05)
+ 8. GRINFRA      Rs     720.90    -3.39%  (52W low: 715.00)
+ 9. OSWALAGRO    Rs      30.60    -2.95%  (52W low: 30.60)
+10. TEMBO        Rs      46.94    -2.67%  (52W low: 45.96)
 
-Ranked by % change among stocks touching a new 52-week level. Data as of 30 Nov 2026, 11:55 AM IST. Source: NSE India.
-For information only. Not investment advice. Please consult your advisor before investing.
+Ranked by % change among stocks touching a new 52-week level. Data as of 30 Nov 2026, 12:58 PM IST. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.
 
 Regards,
+SMC Global Securities Ltd
+
+--
+SMC Global Securities Ltd | CIN : L74899DL1994PLC063609 | Registered Office: 11/6B, Shanti Chamber, Pusa Road, Delhi-110005. | Tel +91-11-30111000 | Compliance Officer: Mr. Vikas Sethi | Tel +91-11-30111000 Extn. 340 | Email:-vikassethi@smcindiaonline.com | Customer Care Email -smc.care@smcindiaonline.com | Complaint Email -igc@smcindiaonline.com | website: www.smctradeonline.com
+SEBI Reg. No. INZ000199438, Member: NSE (07714), BSE (470), MSEI (1002), MCX (8200) & NCDEX (00021). DP SEBI Regn. No. CDSL/NSDL-IN-DP-130-2015, SMC Research Analyst Registration- INH100001849, Mutual Funds Distributor ARN No. 29345. *Insurance services are offered through SMC Insurance Brokers Pvt. Ltd. IRDAI Regn. No: DB 272/04 License No. 289 Valid upto 27/01/2026.
+Disclaimer: Investment in securities market are subject to market risks. Read all the related documents carefully before investing. Please Refer Below Link: www.smctradeonline.com/disclaimer
