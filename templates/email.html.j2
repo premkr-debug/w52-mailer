@@ -1,9 +1,10 @@
 <!doctype html><html><body style="margin:0;background:#f3f5f9;font-family:Arial,Helvetica,sans-serif;color:#0b1220">
 <table width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:20px 10px">
 <table width="600" cellpadding="0" cellspacing="0" style="max-width:600px;background:#fff;border-radius:10px;overflow:hidden">
-<tr><td style="background:#0b1220;color:#fff;padding:22px 26px">
- <div style="font-size:12px;letter-spacing:1px;color:#8c9bb4">{{ brand }} | MARKET WATCH</div>
- <div style="font-size:22px;font-weight:bold;margin-top:6px">52-Week High / Low - NSE</div>
+<tr><td bgcolor="#0b1220" style="background:#0b1220;color:#fff;padding:22px 26px">
+ <img src="{{ logo_url }}" alt="SMC - moneywise. be wise." width="190" style="display:block;border:0;height:auto;width:190px;max-width:100%">
+ <div style="font-size:12px;letter-spacing:1px;color:#8c9bb4;margin-top:18px">MARKET WATCH</div>
+ <div style="font-size:22px;font-weight:bold;margin-top:4px;color:#fff">52-Week High / Low - NSE</div>
  <div style="font-size:13px;color:#8c9bb4;margin-top:4px">{{ date }}</div></td></tr>
 <tr><td style="padding:20px 26px 4px;font-size:14px">Hi {{ name_token|safe }}, <b>{{ n_high }}</b> stocks hit a fresh 52-week high and <b>{{ n_low }}</b> hit a fresh 52-week low.</td></tr>
 {% for title, rows, color in [('Top ' ~ top_n ~ ' - 52-Week High', highs, '#16a34a'), ('Top ' ~ top_n ~ ' - 52-Week Low', lows, '#dc2626')] %}
@@ -14,5 +15,7 @@
 <td align="left"><b>{{ loop.index }}. {{ r.symbol }}</b><br><span style="color:#6b7280;font-size:11px">{{ r.name }}</span></td>
 <td>{{ r.ltp|inr }}</td><td style="color:{{ '#16a34a' if r.pchg >= 0 else '#dc2626' }};font-weight:bold">{{ r.pchg|pct }}</td><td>{{ r.level|inr }}</td></tr>
 {% endfor %}</table></td></tr>{% endfor %}
-<tr><td style="padding:20px 26px;font-size:11px;color:#6b7280;line-height:1.5">Ranked by % change among stocks touching a new 52-week level. Data as of {{ asof }}. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.</td></tr>
+<tr><td style="padding:20px 26px 14px;font-size:11px;color:#6b7280;line-height:1.5">Ranked by % change among stocks touching a new 52-week level. Data as of {{ asof }}. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.</td></tr>
+<tr><td bgcolor="#0b1220" style="background:#0b1220;padding:20px 26px;font-size:10px;color:#8c9bb4;line-height:1.55">
+{% include "_disclaimer.html.j2" %}</td></tr>
 </table></td></tr></table></body></html>
