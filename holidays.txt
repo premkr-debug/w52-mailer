@@ -1,3 +1,25 @@
 # NSE trading holidays, one date per line as YYYY-MM-DD (weekends are skipped automatically).
 # Copy the list from nseindia.com > Resources > Exchange Communication > Holidays. Verify before relying on it.
 # 2026-12-25   # Christmas (check NSE list)
+
+
+1	15-Jan-2026	Thursday	Municipal Corporation Election - Maharashtra
+2	26-Jan-2026	Monday	Republic Day
+3	03-Mar-2026	Tuesday	Holi
+4	26-Mar-2026	Thursday	Shri Ram Navami
+5	31-Mar-2026	Tuesday	Shri Mahavir Jayanti
+6	03-Apr-2026	Friday	Good Friday
+7	14-Apr-2026	Tuesday	Dr. Baba Saheb Ambedkar Jayanti
+8	01-May-2026	Friday	Maharashtra Day
+9	28-May-2026	Thursday	Bakri Id
+10	26-Jun-2026	Friday	Muharram
+11	14-Sep-2026	Monday	Ganesh Chaturthi
+12	02-Oct-2026	Friday	Mahatma Gandhi Jayanti
+13	20-Oct-2026	Tuesday	Dussehra
+14	10-Nov-2026	Tuesday	Diwali-Balipratipada
+15	24-Nov-2026	Tuesday	Prakash Gurpurb Sri Guru Nanak Dev
+16	25-Dec-2026	Friday	Christmas
+17	15-Feb-2026	Sunday	Mahashivratri
+18	21-Mar-2026	Saturday	Id-Ul-Fitr (Ramadan Eid)
+19	15-Aug-2026	Saturday	Independence Day
+20	08-Nov-2026	Sunday	Diwali Laxmi Pujan*

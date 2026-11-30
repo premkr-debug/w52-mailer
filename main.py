@@ -18,7 +18,13 @@ from PIL import Image, ImageDraw, ImageFont
 
 BASE = Path(__file__).parent
 LATEST, IMAGES = BASE / "latest", BASE / "images"
+ASSETS = BASE / "assets"
 IST = ZoneInfo("Asia/Kolkata")
+BRAND_DEFAULT = "SMC Global Securities Ltd"
+CARD_DISCLAIMER = ("SMC Global Securities Ltd | CIN: L74899DL1994PLC063609 | SEBI Reg. No. INZ000199438 | "
+    "Member: NSE (07714), BSE (470), MSEI (1002), MCX (8200) & NCDEX (00021) | SMC Research Analyst Registration - INH100001849. "
+    "Source: NSE India. For information only; not investment advice. Please consult your advisor before investing. Disclaimer: Investment in securities market are subject to market risks. "
+    "Read all the related documents carefully before investing. www.smctradeonline.com/disclaimer")
 TOP_N = 10
 KEEP_DAYS = 45
 log = logging.getLogger("w52")
@@ -125,33 +131,48 @@ def _font(size, bold=False):
             return ImageFont.truetype(p, size)
     return ImageFont.load_default()
 
+def _wrap(d, text, font, width):
+    lines, cur = [], ""
+    for w in text.split():
+        t = (cur + " " + w).strip()
+        if d.textlength(t, font=font) <= width: cur = t
+        else: lines.append(cur); cur = w
+    return lines + [cur]
+
 def render_card(kind, rows, total, date_str, path):
-    """1080x1350 PNG (4:5) - good for WhatsApp image header/message."""
+    """1080x1350 PNG (4:5), dark theme -> white SMC logo, disclaimer footer."""
     W, H = 1080, 1350
     up = kind == "high"
     accent = (22, 163, 74) if up else (220, 38, 38)
     bg, panel, ink, mute = (11, 18, 32), (20, 30, 50), (240, 244, 250), (140, 155, 180)
     im = Image.new("RGB", (W, H), bg); d = ImageDraw.Draw(im)
     d.rectangle([0, 0, W, 14], fill=accent)
-    d.text((60, 60), "52-WEEK " + ("HIGH" if up else "LOW"), font=_font(64, True), fill=accent)
+    logo = Image.open(ASSETS / "smc-logo-white.png").convert("RGBA")
+    lw = 300; logo = logo.resize((lw, round(logo.height * lw / logo.width)), Image.LANCZOS)
+    im.paste(logo, (W - 60 - lw, 52), logo)
+    d.text((60, 60), "52-WEEK " + ("HIGH" if up else "LOW"), font=_font(58, True), fill=accent)
     d.text((60, 140), f"Top {len(rows)} NSE stocks  |  {date_str}", font=_font(32), fill=ink)
     d.text((60, 190), f"{total} stocks hit a fresh 52-week {'high' if up else 'low'}", font=_font(26), fill=mute)
-    y = 260
+    y = 250
     for x, t in ((60, "#  STOCK"), (640, "LTP (Rs)"), (780, "CHG %"), (910, "52W LVL")):
         d.text((x, y), t, font=_font(22, True), fill=mute)
-    y += 45; rh = 92
+    y += 40; rh = 88
     for i, r in enumerate(rows, 1):
         d.rounded_rectangle([40, y, W - 40, y + rh - 10], 14, fill=panel)
-        d.text((62, y + 24), f"{i:02d}", font=_font(26, True), fill=mute)
-        d.text((120, y + 12), r["symbol"][:14], font=_font(30, True), fill=ink)
-        d.text((120, y + 52), (r["name"] or "")[:28], font=_font(18), fill=mute)
-        d.text((640, y + 28), f"{r['ltp']:,.2f}" if r["ltp"] else "-", font=_font(26), fill=ink)
+        d.text((62, y + 22), f"{i:02d}", font=_font(26, True), fill=mute)
+        d.text((120, y + 10), r["symbol"][:14], font=_font(29, True), fill=ink)
+        d.text((120, y + 46), (r["name"] or "")[:28], font=_font(18), fill=mute)
+        d.text((640, y + 24), f"{r['ltp']:,.2f}" if r["ltp"] else "-", font=_font(26), fill=ink)
         c = (22, 163, 74) if r["pchg"] >= 0 else (239, 68, 68)
-        d.text((780, y + 28), f"{r['pchg']:+.2f}%", font=_font(26, True), fill=c)
-        d.text((910, y + 28), f"{r['level']:,.0f}" if r["level"] else "-", font=_font(24), fill=ink)
+        d.text((780, y + 24), f"{r['pchg']:+.2f}%", font=_font(26, True), fill=c)
+        d.text((910, y + 24), f"{r['level']:,.0f}" if r["level"] else "-", font=_font(24), fill=ink)
         y += rh
-    d.text((60, H - 95), "Data: NSE India. For information only; not investment advice.", font=_font(20), fill=mute)
-    d.text((60, H - 60), os.getenv("BRAND_NAME", "Your Brokerage"), font=_font(24, True), fill=ink)
+    # footer: divider + disclaimer
+    fy = 1186
+    d.line([60, fy, W - 60, fy], fill=(40, 55, 85), width=2)
+    f = _font(17); ty = fy + 16
+    for ln in _wrap(d, CARD_DISCLAIMER, f, W - 120):
+        d.text((60, ty), ln, font=f, fill=mute); ty += 24
     im.save(path, "PNG", optimize=True)
 
 # ----------------------------------------------------------- notifications
@@ -198,9 +219,15 @@ def run(a):
         raise RuntimeError("NSE returned no 52-week data")
 
     day, date_str = now.strftime("%Y-%m-%d"), now.strftime("%d %b %Y")
+    repo, branch = os.getenv("GITHUB_REPOSITORY"), os.getenv("GITHUB_REF_NAME", "main")
+    raw = f"https://raw.githubusercontent.com/{repo}/{branch}" if repo else "(push to GitHub to get public URLs)"
+    if os.getenv("LOGO_URL"): logo_url = os.getenv("LOGO_URL")
+    elif repo: logo_url = f"{raw}/assets/smc-logo-white.png"
+    else:  # local preview only: embed so the HTML shows the logo offline
+        import base64; logo_url = "data:image/png;base64," + base64.b64encode((ASSETS / "smc-logo-white.png").read_bytes()).decode()
     ctx = dict(date=date_str, asof=now.strftime("%d %b %Y, %I:%M %p IST"), highs=hi, lows=lo,
-               n_high=n_hi, n_low=n_lo, top_n=TOP_N, brand=os.getenv("BRAND_NAME", "Your Brokerage"),
-               name_token=os.getenv("NAME_TOKEN", "${firstName}"))
+               n_high=n_hi, n_low=n_lo, top_n=TOP_N, brand=os.getenv("BRAND_NAME") or BRAND_DEFAULT,
+               name_token=os.getenv("NAME_TOKEN") or "${firstName}", logo_url=logo_url)
     txt, html, wa = render_texts(ctx)
 
     LATEST.mkdir(exist_ok=True); IMAGES.mkdir(exist_ok=True)
@@ -211,8 +238,6 @@ def run(a):
     (LATEST / "email.txt").write_text(txt); (LATEST / "email.html").write_text(html)
     (LATEST / "whatsapp_caption.txt").write_text(wa)
 
-    repo, branch = os.getenv("GITHUB_REPOSITORY"), os.getenv("GITHUB_REF_NAME", "main")
-    raw = f"https://raw.githubusercontent.com/{repo}/{branch}" if repo else "(push to GitHub to get public URLs)"
     links = (f"Email subject:\n52-Week High/Low: Top {TOP_N} NSE Stocks | {date_str}\n\n"
              f"WhatsApp image URLs (paste into WebEngage):\n"
              f"HIGH: {raw}/images/{day}_52w_high.png\nLOW : {raw}/images/{day}_52w_low.png\n\n"
