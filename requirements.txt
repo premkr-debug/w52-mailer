@@ -1,0 +1,5 @@
+requests
+jinja2
+pillow
+python-dotenv
+nsetools
