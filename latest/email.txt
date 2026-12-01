@@ -1,34 +1,34 @@
 Hi ${firstName},
 
-52-WEEK HIGH / LOW - NSE | 30 Nov 2026
+52-WEEK HIGH / LOW - NSE | 01 Dec 2026
 
-73 stocks hit a fresh 52-week HIGH and 42 hit a fresh 52-week LOW.
+73 stocks hit a fresh 52-week HIGH and 18 hit a fresh 52-week LOW.
 
 TOP 10 - 52-WEEK HIGH
- 1. HALEOSLABS   Rs   1,942.20   +17.21%  (52W high: 1,982.00)
- 2. SHUKRAMED    Rs     103.50   +15.01%  (52W high: 104.66)
- 3. IGIL         Rs     472.60   +10.00%  (52W high: 472.60)
- 4. PDSL         Rs     457.65    +8.98%  (52W high: 461.00)
- 5. BOSCHLTD     Rs  53,275.00    +8.35%  (52W high: 53,600.00)
- 6. EIMCOELECO   Rs   2,866.70    +8.28%  (52W high: 2,898.50)
- 7. ICIL         Rs     635.55    +7.43%  (52W high: 667.00)
- 8. CUPID        Rs     417.30    +7.14%  (52W high: 419.00)
- 9. DYNAMATECH   Rs  14,802.00    +6.67%  (52W high: 14,860.00)
-10. SPORTKING    Rs     265.54    +6.63%  (52W high: 272.59)
+ 1. SFCTECH      Rs     505.00   +18.80%  (52W high: 510.10)
+ 2. MLKFOOD      Rs     117.20   +13.83%  (52W high: 123.55)
+ 3. KRISHNADEF   Rs   1,428.00    +7.72%  (52W high: 1,434.00)
+ 4. VEEFIN       Rs     344.60    +6.28%  (52W high: 350.00)
+ 5. SHARDAMOTR   Rs   1,115.40    +5.71%  (52W high: 1,127.90)
+ 6. WOCKPHARMA   Rs   2,426.00    +5.29%  (52W high: 2,465.00)
+ 7. ARIS         Rs     199.13    +5.19%  (52W high: 203.10)
+ 8. DBOL         Rs     161.05    +4.69%  (52W high: 162.40)
+ 9. SHUKRAMED    Rs     104.53    +4.55%  (52W high: 107.33)
+10. NINSYS       Rs   1,060.10    +4.10%  (52W high: 1,069.20)
 
 TOP 10 - 52-WEEK LOW
- 1. SECURKLOUD   Rs      11.03    -9.59%  (52W low: 11.00)
- 2. INTENTECH    Rs      63.70    -8.20%  (52W low: 63.50)
- 3. SHERVANI     Rs     291.60    -6.10%  (52W low: 291.60)
- 4. ENNATURE     Rs     155.00    -5.14%  (52W low: 151.00)
- 5. ELITECON     Rs       3.90    -4.41%  (52W low: 3.88)
- 6. CRYSTALCP    Rs     253.45    -3.78%  (52W low: 250.00)
- 7. TCI          Rs     724.50    -3.41%  (52W low: 702.05)
- 8. GRINFRA      Rs     720.90    -3.39%  (52W low: 715.00)
- 9. OSWALAGRO    Rs      30.60    -2.95%  (52W low: 30.60)
-10. TEMBO        Rs      46.94    -2.67%  (52W low: 45.96)
+ 1. SUVIDHAA     Rs       1.45   -15.70%  (52W low: 1.44)
+ 2. TRANSCOR     Rs      21.58    -6.34%  (52W low: 20.00)
+ 3. ELITECON     Rs       3.71    -4.38%  (52W low: 3.69)
+ 4. INTENTECH    Rs      57.71    -2.52%  (52W low: 56.77)
+ 5. INDOTHAI     Rs      26.76    -1.91%  (52W low: 26.47)
+ 6. PANCHMAHQ    Rs     243.26    -1.77%  (52W low: 232.00)
+ 7. GRMOVER      Rs      74.32    -1.67%  (52W low: 69.69)
+ 8. PAVNAIND     Rs      12.59    -1.64%  (52W low: 12.40)
+ 9. VSTTILLERS   Rs   3,312.80    -1.60%  (52W low: 3,310.20)
+10. HGM          Rs      36.39    -1.25%  (52W low: 36.01)
 
-Ranked by % change among stocks touching a new 52-week level. Data as of 30 Nov 2026, 12:58 PM IST. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.
+Ranked by % change among stocks touching a new 52-week level. Data as of 01 Dec 2026, 11:29 AM IST. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.
 
 Regards,
 SMC Global Securities Ltd
