@@ -1,9 +1,9 @@
-*52-Week High/Low | 02 Dec 2026*
-66 stocks at 52W High, 23 at 52W Low.
+*52-Week High/Low | 03 Dec 2026*
+50 stocks at 52W High, 21 at 52W Low.
 
-*Top 5 highs:* THOMASCOTT (+13.62%), TPLPLASTEH (+10.09%), VEEGALAND (+8.42%), SYNCOMF (+7.31%), MACPOWER (+7.20%)
+*Top 5 highs:* HALEOSLABS (+9.86%), CYIENT (+7.28%), URBANCO (+7.20%), ARVSMART (+5.69%), NINSYS (+5.00%)
 
-*Top 5 lows:* RAMANEWS (-5.62%), GENUSPAPER (-5.31%), PAVNAIND (-5.14%), EUROBOND (-4.92%), ELITECON (-4.88%)
+*Top 5 lows:* RAMANEWS (-5.76%), SIMPLXREA (-5.00%), ELITECON (-4.84%), TCC (-4.01%), VADILENT (-3.62%)
 
 Full lists in the images. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.
 _SMC Global Securities Ltd | SEBI Reg. No. INZ000199438. Investment in securities market are subject to market risks. Read all the related documents carefully before investing. www.smctradeonline.com/disclaimer_
