@@ -1,34 +1,34 @@
 Hi ${firstName},
 
-52-WEEK HIGH / LOW - NSE | 03 Dec 2026
+52-WEEK HIGH / LOW - NSE | 07 Dec 2026
 
-50 stocks hit a fresh 52-week HIGH and 21 hit a fresh 52-week LOW.
+78 stocks hit a fresh 52-week HIGH and 23 hit a fresh 52-week LOW.
 
 TOP 10 - 52-WEEK HIGH
- 1. HALEOSLABS   Rs   2,440.00    +9.86%  (52W high: 2,440.00)
- 2. CYIENT       Rs   1,315.00    +7.28%  (52W high: 1,353.20)
- 3. URBANCO      Rs     198.39    +7.20%  (52W high: 199.40)
- 4. ARVSMART     Rs     689.20    +5.69%  (52W high: 714.40)
- 5. NINSYS       Rs   1,149.20    +5.00%  (52W high: 1,149.20)
- 6. SONA         Rs     140.83    +4.79%  (52W high: 145.80)
- 7. AONESTEELS   Rs     542.20    +4.54%  (52W high: 553.00)
- 8. UNOMINDA     Rs   1,442.60    +4.54%  (52W high: 1,446.30)
- 9. GREAVESCOT   Rs     361.90    +4.50%  (52W high: 366.20)
-10. QPOWER       Rs   1,709.30    +4.05%  (52W high: 1,728.60)
+ 1. DOLLEX       Rs      47.30   +14.72%  (52W high: 49.47)
+ 2. DELTACORP    Rs      87.94   +13.85%  (52W high: 89.40)
+ 3. REGAAL       Rs     105.04   +10.58%  (52W high: 107.90)
+ 4. KAPSTON      Rs     699.00   +10.45%  (52W high: 700.00)
+ 5. SHIVAMILLS   Rs      71.95    +9.18%  (52W high: 72.00)
+ 6. SBCL         Rs   1,279.00    +8.28%  (52W high: 1,279.00)
+ 7. STEL         Rs     722.60    +6.69%  (52W high: 730.00)
+ 8. PARAGMILK    Rs     380.35    +6.45%  (52W high: 389.90)
+ 9. PDSL         Rs     493.65    +6.08%  (52W high: 511.00)
+10. SUNSHINE     Rs     583.35    +5.49%  (52W high: 583.80)
 
 TOP 10 - 52-WEEK LOW
- 1. RAMANEWS     Rs      23.40    -5.76%  (52W low: 23.13)
- 2. SIMPLXREA    Rs     113.45    -5.00%  (52W low: 113.45)
- 3. ELITECON     Rs       3.34    -4.84%  (52W low: 3.34)
- 4. TCC          Rs      33.52    -4.01%  (52W low: 33.12)
- 5. VADILENT     Rs   8,415.00    -3.62%  (52W low: 6,985.00)
- 6. PAVNAIND     Rs      10.92    -3.45%  (52W low: 10.58)
- 7. HGM          Rs      35.60    -2.94%  (52W low: 35.10)
- 8. SHRADHA      Rs      24.00    -2.68%  (52W low: 23.00)
- 9. TRUALT       Rs     311.15    -2.26%  (52W low: 310.15)
-10. FOODLINK     Rs     189.97    -1.06%  (52W low: 186.35)
+ 1. SEPC         Rs       4.33    -5.87%  (52W low: 4.32)
+ 2. ARCL         Rs     196.00    -4.85%  (52W low: 196.00)
+ 3. AARVI        Rs     117.25    -3.42%  (52W low: 111.80)
+ 4. INTENTECH    Rs      48.48    -3.06%  (52W low: 48.00)
+ 5. SECURKLOUD   Rs      10.02    -2.91%  (52W low: 10.00)
+ 6. IONEXCHANG   Rs     253.80    -2.22%  (52W low: 253.35)
+ 7. TOYAMSL      Rs       0.57    -1.72%  (52W low: 0.56)
+ 8. KEI          Rs   3,633.20    -1.41%  (52W low: 3,626.00)
+ 9. BOHRAIND     Rs      11.60    -0.94%  (52W low: 11.59)
+10. VAIBHAVGBL   Rs     148.66    -0.87%  (52W low: 147.96)
 
-Ranked by % change among stocks touching a new 52-week level. Data as of 03 Dec 2026, 11:35 AM IST. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.
+Ranked by % change among stocks touching a new 52-week level. Data as of 07 Dec 2026, 10:34 AM IST. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.
 
 Regards,
 SMC Global Securities Ltd
