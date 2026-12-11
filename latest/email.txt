@@ -1,34 +1,34 @@
 Hi ${firstName},
 
-52-WEEK HIGH / LOW - NSE | 10 Dec 2026
+52-WEEK HIGH / LOW - NSE | 11 Dec 2026
 
-56 stocks hit a fresh 52-week HIGH and 28 hit a fresh 52-week LOW.
+38 stocks hit a fresh 52-week HIGH and 76 hit a fresh 52-week LOW.
 
 TOP 10 - 52-WEEK HIGH
- 1. SGLRES       Rs       3.49    +9.75%  (52W high: 3.49)
- 2. KAPSTON      Rs     149.75    +8.20%  (52W high: 152.20)
- 3. TRIGYN       Rs      75.92    +7.93%  (52W high: 77.70)
- 4. MGEL         Rs      21.99    +6.44%  (52W high: 21.99)
- 5. AARTIPHARM   Rs   1,164.50    +6.04%  (52W high: 1,175.00)
- 6. ENNATURE     Rs     289.56    +6.00%  (52W high: 300.00)
- 7. ZETWERK      Rs     206.10    +5.02%  (52W high: 211.65)
- 8. BI           Rs     120.62    +5.00%  (52W high: 120.62)
- 9. AAREYDRUGS   Rs     117.33    +4.99%  (52W high: 117.33)
-10. ARIS         Rs     206.36    +4.99%  (52W high: 212.00)
+ 1. BANCOINDIA   Rs     780.80   +12.26%  (52W high: 798.00)
+ 2. HIKAL        Rs     258.91   +11.97%  (52W high: 261.30)
+ 3. TMCINDIA     Rs     770.00   +10.00%  (52W high: 770.00)
+ 4. SGLRES       Rs       3.83    +9.74%  (52W high: 3.83)
+ 5. INTEGRIS     Rs     519.75    +8.28%  (52W high: 526.80)
+ 6. ZETWERK      Rs     215.13    +5.97%  (52W high: 215.75)
+ 7. CRAFTSMAN    Rs  13,378.00    +5.02%  (52W high: 13,648.00)
+ 8. BI           Rs     126.65    +5.00%  (52W high: 126.65)
+ 9. SGRL         Rs     779.80    +4.65%  (52W high: 819.00)
+10. SHADOWFAX    Rs     323.25    +4.41%  (52W high: 325.80)
 
 TOP 10 - 52-WEEK LOW
- 1. SEPC         Rs       3.93    -7.75%  (52W low: 3.79)
- 2. SWARA        Rs      99.72    -7.04%  (52W low: 99.00)
- 3. SECURKLOUD   Rs       8.80    -6.28%  (52W low: 8.76)
- 4. ZENITHEXPO   Rs     150.00    -6.25%  (52W low: 146.13)
- 5. PASHUPATI    Rs      22.99    -4.96%  (52W low: 22.99)
- 6. SRGHFL       Rs      89.23    -3.25%  (52W low: 89.23)
- 7. TRUALT       Rs     281.45    -2.58%  (52W low: 276.10)
- 8. NARMADA      Rs      10.25    -2.57%  (52W low: 9.40)
- 9. JKSHAH       Rs     165.99    -2.01%  (52W low: 163.82)
-10. NILASPACES   Rs       8.29    -2.01%  (52W low: 7.26)
+ 1. TRAVELPLUS   Rs     156.36   -10.09%  (52W low: 142.20)
+ 2. SECURKLOUD   Rs       8.00    -9.30%  (52W low: 8.00)
+ 3. PASHUPATI    Rs      21.85    -4.96%  (52W low: 21.85)
+ 4. PRAENG       Rs      15.24    -4.21%  (52W low: 14.36)
+ 5. EMPOWER      Rs       0.91    -4.21%  (52W low: 0.91)
+ 6. ELITECON     Rs       3.01    -4.14%  (52W low: 2.99)
+ 7. GODAVARIB    Rs     174.70    -3.06%  (52W low: 173.03)
+ 8. INDOTHAI     Rs      25.38    -2.87%  (52W low: 25.20)
+ 9. PIIND        Rs   1,546.60    -2.79%  (52W low: 1,545.70)
+10. VMM          Rs      82.25    -2.32%  (52W low: 82.20)
 
-Ranked by % change among stocks touching a new 52-week level. Data as of 10 Dec 2026, 11:02 AM IST. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.
+Ranked by % change among stocks touching a new 52-week level. Data as of 11 Dec 2026, 10:55 AM IST. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.
 
 Regards,
 SMC Global Securities Ltd
