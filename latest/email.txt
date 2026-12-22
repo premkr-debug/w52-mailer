@@ -1,34 +1,34 @@
 Hi ${firstName},
 
-52-WEEK HIGH / LOW - NSE | 21 Dec 2026
+52-WEEK HIGH / LOW - NSE | 22 Dec 2026
 
-56 stocks hit a fresh 52-week HIGH and 103 hit a fresh 52-week LOW.
+30 stocks hit a fresh 52-week HIGH and 200 hit a fresh 52-week LOW.
 
 TOP 10 - 52-WEEK HIGH
- 1. BELRISE      Rs     272.77   +12.61%  (52W high: 272.95)
- 2. MANAKSIA     Rs      94.95   +10.00%  (52W high: 94.95)
- 3. GRANDOAK     Rs      59.00    +9.40%  (52W high: 59.30)
- 4. MANAKSTEEL   Rs     188.84    +5.00%  (52W high: 188.84)
- 5. HAL          Rs   5,797.50    +4.24%  (52W high: 5,965.00)
- 6. ONEPOINT     Rs      97.12    +3.93%  (52W high: 97.40)
- 7. APLLTD       Rs   1,159.90    +3.47%  (52W high: 1,169.00)
- 8. ACSTECH      Rs      88.28    +3.25%  (52W high: 89.95)
- 9. DATAPATTNS   Rs   5,256.70    +3.17%  (52W high: 5,293.50)
-10. SHALPAINTS   Rs     155.00    +2.92%  (52W high: 155.44)
+ 1. TONBO        Rs   1,908.80   +10.50%  (52W high: 1,914.60)
+ 2. DEEP         Rs      47.32    +8.93%  (52W high: 52.00)
+ 3. GRANDOAK     Rs      62.50    +5.36%  (52W high: 65.25)
+ 4. MANAKSTEEL   Rs     198.28    +5.00%  (52W high: 198.28)
+ 5. MANAKSIA     Rs      99.10    +4.37%  (52W high: 104.44)
+ 6. MODIS        Rs     477.40    +3.83%  (52W high: 488.00)
+ 7. INTEGRIS     Rs     523.90    +2.95%  (52W high: 535.00)
+ 8. MAHESHWARI   Rs      77.62    +2.21%  (52W high: 78.50)
+ 9. SEDEMAC      Rs   3,779.90    +1.90%  (52W high: 3,789.90)
+10. CYIENT       Rs   1,485.30    +1.40%  (52W high: 1,493.70)
 
 TOP 10 - 52-WEEK LOW
- 1. GAYAHWS      Rs       1.52    -8.43%  (52W low: 1.35)
- 2. VOGL         Rs      24.78    -7.12%  (52W low: 24.55)
- 3. RRECL        Rs     116.08    -6.53%  (52W low: 101.10)
- 4. GLOBALVECT   Rs     104.98    -5.96%  (52W low: 102.10)
- 5. PASHUPATI    Rs      16.09    -4.96%  (52W low: 16.09)
- 6. DCMSHRIRAM   Rs     801.30    -4.69%  (52W low: 800.25)
- 7. RHETAN       Rs      11.18    -4.69%  (52W low: 11.16)
- 8. RIR          Rs     119.02    -4.30%  (52W low: 119.02)
- 9. LATTEYS      Rs      14.70    -3.98%  (52W low: 14.10)
-10. WAAREEENER   Rs   2,037.00    -3.87%  (52W low: 2,031.30)
+ 1. MICEL        Rs      29.89    -7.52%  (52W low: 29.57)
+ 2. PASHUPATI    Rs      15.29    -4.97%  (52W low: 15.29)
+ 3. RHETAN       Rs      10.60    -4.93%  (52W low: 10.60)
+ 4. SSRETAIL     Rs     590.20    -4.78%  (52W low: 588.50)
+ 5. NLCINDIA     Rs     214.40    -4.19%  (52W low: 214.32)
+ 6. IOB          Rs      27.13    -4.17%  (52W low: 27.11)
+ 7. NCC          Rs     110.34    -3.71%  (52W low: 110.15)
+ 8. SWARA        Rs      86.20    -3.61%  (52W low: 85.81)
+ 9. GKENERGY     Rs      73.60    -3.42%  (52W low: 72.75)
+10. BORORENEW    Rs     354.55    -3.41%  (52W low: 354.00)
 
-Ranked by % change among stocks touching a new 52-week level. Data as of 21 Dec 2026, 10:19 AM IST. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.
+Ranked by % change among stocks touching a new 52-week level. Data as of 22 Dec 2026, 10:09 AM IST. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.
 
 Regards,
 SMC Global Securities Ltd
