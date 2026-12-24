@@ -1,34 +1,34 @@
 Hi ${firstName},
 
-52-WEEK HIGH / LOW - NSE | 23 Dec 2026
+52-WEEK HIGH / LOW - NSE | 24 Dec 2026
 
-32 stocks hit a fresh 52-week HIGH and 108 hit a fresh 52-week LOW.
+31 stocks hit a fresh 52-week HIGH and 86 hit a fresh 52-week LOW.
 
 TOP 10 - 52-WEEK HIGH
- 1. SAICAPI      Rs     197.28   +20.00%  (52W high: 197.28)
- 2. GRANDOAK     Rs      68.48    +4.95%  (52W high: 68.51)
- 3. HARSHA       Rs     513.35    +4.49%  (52W high: 520.00)
- 4. SILLVERTON   Rs      73.90    +4.08%  (52W high: 74.00)
- 5. COHANCE      Rs     597.80    +3.88%  (52W high: 598.00)
- 6. JUBLPHARMA   Rs   1,208.45    +2.72%  (52W high: 1,212.00)
- 7. APLLTD       Rs   1,197.90    +2.62%  (52W high: 1,200.00)
- 8. POLYMED      Rs   1,962.70    +1.80%  (52W high: 1,981.90)
- 9. METROPOLIS   Rs     669.20    +1.76%  (52W high: 673.50)
-10. CYIENT       Rs   1,519.70    +1.67%  (52W high: 1,527.80)
+ 1. SAICAPI      Rs     217.00   +10.00%  (52W high: 217.00)
+ 2. TOTAL        Rs      87.15    +5.56%  (52W high: 88.00)
+ 3. GRANDOAK     Rs      71.93    +4.99%  (52W high: 71.93)
+ 4. HOTELPOLO    Rs     247.95    +3.31%  (52W high: 264.00)
+ 5. TCPLPACK     Rs   4,839.50    +3.26%  (52W high: 4,908.80)
+ 6. FIBE         Rs     212.16    +3.25%  (52W high: 214.00)
+ 7. FINEORG      Rs   6,703.50    +1.43%  (52W high: 6,750.00)
+ 8. GUJVICTORY   Rs     171.21    +1.31%  (52W high: 176.90)
+ 9. AEGISVOPAK   Rs     323.70    +1.16%  (52W high: 332.85)
+10. UJINPHARMA   Rs     167.74    +1.05%  (52W high: 167.75)
 
 TOP 10 - 52-WEEK LOW
- 1. MOTISONS     Rs       7.85   -19.98%  (52W low: 7.85)
- 2. SUNLOC       Rs      62.05   -10.06%  (52W low: 60.00)
- 3. GENCON       Rs      20.90    -7.15%  (52W low: 19.90)
- 4. AVONMORE     Rs       8.84    -6.26%  (52W low: 8.79)
- 5. ARCOTECH     Rs       7.50    -4.94%  (52W low: 7.50)
- 6. RHETAN       Rs      10.12    -4.71%  (52W low: 10.12)
- 7. PAVNAIND     Rs       9.54    -4.50%  (52W low: 9.32)
- 8. FISCHER      Rs      18.29    -4.29%  (52W low: 18.15)
- 9. NARMADA      Rs       8.40    -4.22%  (52W low: 8.36)
-10. MATANGI      Rs     134.77    -4.19%  (52W low: 133.36)
+ 1. NARMADA      Rs       7.06    -9.95%  (52W low: 7.06)
+ 2. LEXUS        Rs       6.80    -9.69%  (52W low: 6.25)
+ 3. MOMSBELIEF   Rs     189.85    -7.05%  (52W low: 185.15)
+ 4. MOTISONS     Rs       7.37    -6.11%  (52W low: 7.07)
+ 5. PASHUPATI    Rs      13.81    -4.96%  (52W low: 13.81)
+ 6. ARCOTECH     Rs       7.13    -4.93%  (52W low: 7.13)
+ 7. BURNPUR      Rs       9.57    -4.30%  (52W low: 9.50)
+ 8. DGCONTENT    Rs      18.27    -3.38%  (52W low: 18.25)
+ 9. BELLACASA    Rs     167.00    -3.30%  (52W low: 166.80)
+10. LOTUSEYE     Rs      89.06    -3.27%  (52W low: 88.90)
 
-Ranked by % change among stocks touching a new 52-week level. Data as of 23 Dec 2026, 10:10 AM IST. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.
+Ranked by % change among stocks touching a new 52-week level. Data as of 24 Dec 2026, 10:11 AM IST. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.
 
 Regards,
 SMC Global Securities Ltd
