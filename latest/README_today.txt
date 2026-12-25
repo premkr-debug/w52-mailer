@@ -1,9 +1,9 @@
 Email subject:
-52-Week High/Low: Top 10 NSE Stocks | 24 Dec 2026
+52-Week High/Low: Top 10 NSE Stocks | 25 Dec 2026
 
 WhatsApp image URLs (paste into WebEngage):
-HIGH: https://raw.githubusercontent.com/premkr-debug/w52-mailer/main/images/2026-12-24_52w_high.png
-LOW : https://raw.githubusercontent.com/premkr-debug/w52-mailer/main/images/2026-12-24_52w_low.png
+HIGH: https://raw.githubusercontent.com/premkr-debug/w52-mailer/main/images/2026-12-25_52w_high.png
+LOW : https://raw.githubusercontent.com/premkr-debug/w52-mailer/main/images/2026-12-25_52w_low.png
 
-Generated: 24 Dec 2026, 10:11 AM IST
+Generated: 25 Dec 2026, 10:12 AM IST
 Files: latest/email.html, latest/email.txt, latest/whatsapp_caption.txt

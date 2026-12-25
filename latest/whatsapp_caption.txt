@@ -1,9 +1,9 @@
-*52-Week High/Low | 24 Dec 2026*
-31 stocks at 52W High, 86 at 52W Low.
+*52-Week High/Low | 25 Dec 2026*
+50 stocks at 52W High, 141 at 52W Low.
 
-*Top 5 highs:* SAICAPI (+10.00%), TOTAL (+5.56%), GRANDOAK (+4.99%), HOTELPOLO (+3.31%), TCPLPACK (+3.26%)
+*Top 5 highs:* ENCUBE (+69.56%), INDGN (+59.24%), AJAXENGG (+21.11%), PRISMOYO (+16.12%), SAICAPI (+10.00%)
 
-*Top 5 lows:* NARMADA (-9.95%), LEXUS (-9.69%), MOMSBELIEF (-7.05%), MOTISONS (-6.11%), PASHUPATI (-4.96%)
+*Top 5 lows:* MOTISONS (-87.27%), NARMADA (-9.95%), MOTISONS (-9.94%), MICEL (-8.55%), LEXUS (-7.44%)
 
 Full lists in the images. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.
 _SMC Global Securities Ltd | SEBI Reg. No. INZ000199438. Investment in securities market are subject to market risks. Read all the related documents carefully before investing. www.smctradeonline.com/disclaimer_
