@@ -1,34 +1,34 @@
 Hi ${firstName},
 
-52-WEEK HIGH / LOW - NSE | 28 Dec 2026
+52-WEEK HIGH / LOW - NSE | 29 Dec 2026
 
-27 stocks hit a fresh 52-week HIGH and 159 hit a fresh 52-week LOW.
+36 stocks hit a fresh 52-week HIGH and 200 hit a fresh 52-week LOW.
 
 TOP 10 - 52-WEEK HIGH
- 1. PRISMOYO     Rs      18.84    +9.34%  (52W high: 19.18)
- 2. INDTONER     Rs      50.70    +8.24%  (52W high: 55.80)
- 3. TOTAL        Rs      94.00    +6.38%  (52W high: 94.95)
- 4. HARSHA       Rs     542.00    +6.32%  (52W high: 554.60)
- 5. MKJEWELS     Rs     191.27    +6.23%  (52W high: 198.00)
- 6. FINEORG      Rs   7,527.50    +3.52%  (52W high: 7,599.00)
- 7. INTEGRIS     Rs     577.60    +3.36%  (52W high: 588.50)
- 8. LUMAXTECH    Rs   2,643.90    +1.89%  (52W high: 2,652.90)
- 9. MONOMARK     Rs      98.29    +1.54%  (52W high: 99.50)
-10. ANJALILAB    Rs     819.10    +1.45%  (52W high: 853.00)
+ 1. SYNCOMF      Rs      32.21   +12.54%  (52W high: 32.60)
+ 2. SCPL         Rs     906.25   +11.03%  (52W high: 968.00)
+ 3. BAJAJHCARE   Rs     523.00    +7.79%  (52W high: 569.70)
+ 4. SEDEMAC      Rs   3,802.90    +6.57%  (52W high: 3,869.20)
+ 5. PGIL         Rs   1,773.00    +4.09%  (52W high: 1,817.00)
+ 6. EIMCOELECO   Rs   2,993.00    +3.67%  (52W high: 3,049.90)
+ 7. RENTOMOJO    Rs     676.50    +3.66%  (52W high: 683.50)
+ 8. SHAILY       Rs   3,918.00    +3.38%  (52W high: 3,945.00)
+ 9. KRISHANA     Rs     258.00    +3.05%  (52W high: 259.89)
+10. LICNETFSEN   Rs     960.79    +2.88%  (52W high: 1,024.00)
 
 TOP 10 - 52-WEEK LOW
- 1. GENCON       Rs      15.64   -18.84%  (52W low: 15.42)
- 2. NAVKARURB    Rs       0.71   -16.47%  (52W low: 0.69)
- 3. SUNSHINE     Rs     300.45    -9.99%  (52W low: 300.45)
- 4. COMSYN       Rs     127.55    -9.99%  (52W low: 127.55)
- 5. MOMSBELIEF   Rs     171.80    -9.98%  (52W low: 171.80)
- 6. NARMADA      Rs       6.42    -9.07%  (52W low: 6.36)
- 7. MOTISONS     Rs       6.44    -8.91%  (52W low: 6.37)
- 8. BEEKAY       Rs     335.30    -8.14%  (52W low: 330.00)
- 9. BILVYAPAR    Rs       3.75    -8.09%  (52W low: 3.70)
-10. ISTLTD       Rs     555.70    -7.37%  (52W low: 533.95)
+ 1. ACEVECTOR    Rs      15.40   -10.05%  (52W low: 15.16)
+ 2. COMSYN       Rs     114.80   -10.00%  (52W low: 114.80)
+ 3. AGIIL        Rs     178.75    -9.99%  (52W low: 178.75)
+ 4. GENCON       Rs      13.88    -9.99%  (52W low: 13.88)
+ 5. SUNSHINE     Rs     270.45    -9.99%  (52W low: 270.45)
+ 6. JAIPURKURT   Rs      18.56    -6.50%  (52W low: 17.26)
+ 7. AGRITECH     Rs      77.50    -5.90%  (52W low: 74.00)
+ 8. ARIHANTSUP   Rs     156.00    -5.44%  (52W low: 155.02)
+ 9. AVONMORE     Rs       8.22    -5.41%  (52W low: 8.19)
+10. RADAAN       Rs       2.05    -5.09%  (52W low: 2.05)
 
-Ranked by % change among stocks touching a new 52-week level. Data as of 28 Dec 2026, 10:24 AM IST. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.
+Ranked by % change among stocks touching a new 52-week level. Data as of 29 Dec 2026, 05:23 PM IST. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.
 
 Regards,
 SMC Global Securities Ltd
