@@ -1,9 +1,9 @@
-*52-Week High/Low | 31 Dec 2026*
-24 stocks at 52W High, 303 at 52W Low.
+*52-Week High/Low | 01 Jan 2027*
+37 stocks at 52W High, 100 at 52W Low.
 
-*Top 5 highs:* SCPL (+8.53%), HALDYNGL (+7.63%), PVTBANK (+5.74%), FIBE (+5.34%), LUMAXTECH (+4.63%)
+*Top 5 highs:* UJINPHARMA (+13.63%), CGVAK (+11.02%), BIRLAPREC (+9.99%), INTEGRIS (+7.50%), ICIL (+5.69%)
 
-*Top 5 lows:* MCLOUD (-19.98%), NAVKARURB (-13.04%), CSM (-12.52%), INFOMEDIA (-12.04%), BLBLIMITED (-11.12%)
+*Top 5 lows:* AONESTEELS (-20.00%), MKEXIM (-14.14%), BLSPOLY (-10.00%), ARCOTECH (-9.96%), ACL (-7.56%)
 
 Full lists in the images. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.
 _SMC Global Securities Ltd | SEBI Reg. No. INZ000199438. Investment in securities market are subject to market risks. Read all the related documents carefully before investing. www.smctradeonline.com/disclaimer_

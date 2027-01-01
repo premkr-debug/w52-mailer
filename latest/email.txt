@@ -1,34 +1,34 @@
 Hi ${firstName},
 
-52-WEEK HIGH / LOW - NSE | 31 Dec 2026
+52-WEEK HIGH / LOW - NSE | 01 Jan 2027
 
-24 stocks hit a fresh 52-week HIGH and 303 hit a fresh 52-week LOW.
+37 stocks hit a fresh 52-week HIGH and 100 hit a fresh 52-week LOW.
 
 TOP 10 - 52-WEEK HIGH
- 1. SCPL         Rs   1,020.15    +8.53%  (52W high: 1,048.00)
- 2. HALDYNGL     Rs     174.88    +7.63%  (52W high: 184.70)
- 3. PVTBANK      Rs      33.00    +5.74%  (52W high: 33.00)
- 4. FIBE         Rs     218.00    +5.34%  (52W high: 227.83)
- 5. LUMAXTECH    Rs   2,877.50    +4.63%  (52W high: 2,896.00)
- 6. EQUAL50ADD   Rs     360.60    +3.77%  (52W high: 369.70)
- 7. MEESHO       Rs     281.75    +2.70%  (52W high: 285.00)
- 8. THELEELA     Rs     781.10    +2.64%  (52W high: 807.75)
- 9. AEGISLOG     Rs   1,660.00    +2.56%  (52W high: 1,668.00)
-10. FORCEMOT     Rs  27,200.00    +2.37%  (52W high: 27,220.00)
+ 1. UJINPHARMA   Rs     216.41   +13.63%  (52W high: 228.54)
+ 2. CGVAK        Rs     175.00   +11.02%  (52W high: 180.00)
+ 3. BIRLAPREC    Rs      66.49    +9.99%  (52W high: 66.49)
+ 4. INTEGRIS     Rs     609.90    +7.50%  (52W high: 619.30)
+ 5. ICIL         Rs     725.00    +5.69%  (52W high: 743.50)
+ 6. IVALUE       Rs     354.00    +5.06%  (52W high: 356.95)
+ 7. ANJALILAB    Rs     861.50    +4.81%  (52W high: 877.80)
+ 8. HONASA       Rs     607.50    +4.38%  (52W high: 609.00)
+ 9. EICHERMOT    Rs   8,846.00    +4.25%  (52W high: 8,914.00)
+10. SYMBIOTEC    Rs   1,817.00    +4.04%  (52W high: 1,834.60)
 
 TOP 10 - 52-WEEK LOW
- 1. MCLOUD       Rs      15.70   -19.98%  (52W low: 15.70)
- 2. NAVKARURB    Rs       0.60   -13.04%  (52W low: 0.59)
- 3. CSM          Rs      67.22   -12.52%  (52W low: 66.90)
- 4. INFOMEDIA    Rs       4.31   -12.04%  (52W low: 3.92)
- 5. BLBLIMITED   Rs      11.35   -11.12%  (52W low: 10.36)
- 6. AVONMORE     Rs       6.90   -10.97%  (52W low: 6.50)
- 7. SHIVAUM      Rs     243.35    -9.99%  (52W low: 243.35)
- 8. ARCOTECH     Rs       5.52    -9.95%  (52W low: 5.52)
- 9. ANSALBU      Rs      57.30    -7.76%  (52W low: 56.37)
-10. BEDMUTHA     Rs      93.85    -7.00%  (52W low: 93.50)
+ 1. AONESTEELS   Rs     322.45   -20.00%  (52W low: 322.45)
+ 2. MKEXIM       Rs      34.50   -14.14%  (52W low: 34.00)
+ 3. BLSPOLY      Rs     202.37   -10.00%  (52W low: 202.37)
+ 4. ARCOTECH     Rs       4.97    -9.96%  (52W low: 4.97)
+ 5. ACL          Rs      33.25    -7.56%  (52W low: 33.15)
+ 6. CSM          Rs      66.15    -7.12%  (52W low: 66.15)
+ 7. IIRM         Rs      94.56    -6.19%  (52W low: 85.00)
+ 8. ANSALBU      Rs      56.00    -6.06%  (52W low: 55.05)
+ 9. DNAMEDIA     Rs       1.95    -5.34%  (52W low: 1.65)
+10. AGIIL        Rs     153.33    -5.00%  (52W low: 153.33)
 
-Ranked by % change among stocks touching a new 52-week level. Data as of 31 Dec 2026, 05:17 PM IST. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.
+Ranked by % change among stocks touching a new 52-week level. Data as of 01 Jan 2027, 05:30 PM IST. Source: NSE India. For information only; not investment advice. Please consult your advisor before investing.
 
 Regards,
 SMC Global Securities Ltd
